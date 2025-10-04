@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  animation: slideUp 2s ease-in-out;
+}
+
+.btn {
+  background: linear-gradient(45deg, #e91e63, #ff4081);
+  color: #fff;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255,64,129,0.5);
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.features, .products, .testimonials {
+  background: #111;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #ff4081;
+}
+
+/* Feature Cards */
+.feature-cards, .product-grid, .testimonial-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card, .product, .testimonial {
+  background: #222;
+  padding: 30px;
+  border-radius: 20px;
+  min-width: 200px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover, .product:hover, .testimonial:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(255,64,129,0.4);
+}
+
+/* Contact Section */
+.contact {
+  background: linear-gradient(45deg, #e91e63, #ff4081);
+  color: rgb(49, 47, 47)414;
+  padding: 60px 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  .feature-cards, .product-grid, .testimonial-grid {
+    flex-direction: column;
+  }
+}
